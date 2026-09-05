@@ -1,0 +1,935 @@
+{
+  "memories": [
+    {
+      "id": "mem-1788360853321",
+      "sourceId": "MEM-MOH7",
+      "tag": "USER_CHAT",
+      "category": "User Preferences",
+      "timestamp": "2026-09-02 14:54:13",
+      "content": "My College Name is P.E.C.H.S Education Foundation Government Science College In Pre-Engineering Intermediate Currently in Second Year",
+      "importance": "CRITICAL",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1788190795116",
+      "sourceId": "MEM-5HVH",
+      "tag": "USER_CHAT",
+      "category": "Projects",
+      "timestamp": "2026-08-31 15:39:55",
+      "content": "Project update: Nahi, bas rehne do yaar. Abhi mera kuch kaam nahi hai. Main kuch kaam kar raha hoon tumhara",
+      "importance": "MEDIUM",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1787815860612",
+      "sourceId": "MEM-RH5K",
+      "tag": "USER_CHAT",
+      "category": "Factual Knowledge",
+      "timestamp": "2026-08-27 07:31:00",
+      "content": "Personal fact: as ka code lkh ke ek txt file main save kar ke do main khod check kar lon ga",
+      "importance": "MEDIUM",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1787812518366",
+      "sourceId": "MEM-N5RQ",
+      "tag": "USER_CHAT",
+      "category": "Factual Knowledge",
+      "timestamp": "2026-08-27 06:35:18",
+      "content": "Personal fact: Yeh, main Karachi mein rehta hoon, toh Karachi ki hi batao, na, yeh memory mein save kar lo",
+      "importance": "MEDIUM",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1787745361887",
+      "sourceId": "MEM-54YJ",
+      "tag": "USER_CHAT",
+      "category": "User Preferences",
+      "timestamp": "2026-08-26 11:56:01",
+      "content": "The user is interested in learning Firebase and needs guidance on educational resources.",
+      "importance": "MEDIUM",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1787664410615-vefvn",
+      "sourceId": "MEM-MT8P8F7B",
+      "tag": "FACT",
+      "category": "Factual Knowledge",
+      "timestamp": "2026-08-25T13:26:50.615Z",
+      "content": "Math problem: (12 + 8) * 3\nAnswer: 60",
+      "importance": "MEDIUM",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1",
+      "sourceId": "MEM-A8F9",
+      "tag": "USER_CHAT",
+      "category": "User Preferences",
+      "timestamp": "2026-08-23 09:14:02",
+      "content": "User prefers detailed technical explanations regarding backend infrastructure and low-latency microservices architectures. Ban colloquial slang in mission briefs.",
+      "pinned": true,
+      "importance": "CRITICAL",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-2",
+      "sourceId": "MEM-B2C1",
+      "tag": "WEB_SCRAPE",
+      "category": "Factual Knowledge",
+      "timestamp": "2026-08-23 08:30:15",
+      "content": "Orbital telemetry protocols updated to v9.42 payload schema with dual redundancy encryption layer (AES-256-GCM / SHA-512 authentication hashes).",
+      "pinned": false,
+      "importance": "HIGH",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-3",
+      "sourceId": "MEM-C77D",
+      "tag": "SYS_AUTONOMOUS",
+      "category": "System Rules",
+      "timestamp": "2026-08-23 07:45:51",
+      "content": "Protocol Omega safety interlock requires dual-key biometric signature before cold purge routines can execute across distributed fleet nodes.",
+      "pinned": true,
+      "importance": "CRITICAL",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-4",
+      "sourceId": "MEM-D110",
+      "tag": "CORE_RULE",
+      "category": "System Rules",
+      "timestamp": "2026-08-22 22:11:09",
+      "content": "Permanent memory state is never automatically pruned or flushed. All episodic nodes are synced to immutable local snapshot cache upon shutdown.",
+      "pinned": true,
+      "importance": "CRITICAL",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-5",
+      "sourceId": "MEM-E452",
+      "tag": "DEVICE_SYNC",
+      "category": "Projects",
+      "timestamp": "2026-08-22 18:20:44",
+      "content": "Project Nexus: Primary command hub synced with OP-ALPHA-MOBILE and SECURE-FACILITY-A edge cluster. High-throughput data tunnel established.",
+      "pinned": false,
+      "importance": "HIGH",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-6",
+      "sourceId": "MEM-F901",
+      "tag": "USER_CHAT",
+      "category": "User Preferences",
+      "timestamp": "2026-08-22 14:05:33",
+      "content": "Commander prefers Amber-Gold (#FFC24B) tactical HUD theme with minimal visual noise and high contrast telemetry readability.",
+      "pinned": false,
+      "importance": "MEDIUM",
+      "syncedToCloud": true
+    },
+    {
+      "id": "mem-1788377270362",
+      "sourceId": "MEM-43LU",
+      "tag": "USER_CHAT",
+      "category": "User Preferences",
+      "timestamp": "2026-09-02 19:27:50",
+      "content": "My Name is Uzair, My Nana name Sikander , My Father name is Umair My GrandFather Name is Zafar, My Sister Name is Emaan, Mother name Is Sadaf, My Small Brother Name Is subhaan, My Nani Name Yasmeen, My Dadi Name is Tasleem",
+      "importance": "CRITICAL",
+      "syncedToCloud": true
+    }
+  ],
+  "operator": {
+    "id": "op-001",
+    "callsign": "VANCE-MAX",
+    "name": "Commander Vance",
+    "email": "max.command@sys.net",
+    "role": "CHIEF OPERATOR",
+    "clearance": "L5 CLEARANCE",
+    "rootAccess": true,
+    "avatar": "OP"
+  },
+  "config": {
+    "activeEngine": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b"
+    },
+    "geminiModelProfileVersion": 3,
+    "publicApiEngineEnabled": true,
+    "publicApiProviders": {},
+    "publicApiProfileVersion": 1,
+    "reasoningLevel": "LOW",
+    "useSearchGrounding": true,
+    "useMapsGrounding": false,
+    "ttsEnabled": true,
+    "ttsProfileVersion": 8,
+    "ttsLogicalVoice": "MAX",
+    "ttsPrimaryProvider": "gemini",
+    "ttsSecondaryProvider": "none",
+    "ttsThirdProvider": "none",
+    "ttsEmergencyFallback": "none",
+    "ttsAutomaticFallback": false,
+    "ttsAutoLanguageDetection": true,
+    "ttsRomanUrduOptimization": true,
+    "ttsStreaming": true,
+    "ttsCacheCommonResponses": true,
+    "ttsSpeechSpeed": 1.1,
+    "ttsVolume": 1,
+    "ttsPitch": 0,
+    "ttsTimeoutMs": 15000,
+    "ttsRetryCount": 1,
+    "ttsAudioFormat": "pcm",
+    "ttsEnglishProvider": "gemini",
+    "ttsHindiProvider": "gemini",
+    "ttsUrduProvider": "gemini",
+    "ttsRomanUrduProvider": "gemini",
+    "ttsEnglishModel": "gemini-3.1-flash-tts-preview",
+    "ttsHindiModel": "gemini-3.1-flash-tts-preview",
+    "ttsUrduModel": "gemini-3.1-flash-tts-preview",
+    "ttsRomanUrduModel": "gemini-3.1-flash-tts-preview",
+    "ttsEnglishVoiceId": "Charon",
+    "ttsHindiVoiceId": "Charon",
+    "ttsUrduVoiceId": "Charon",
+    "ttsRomanUrduVoiceId": "Charon",
+    "personaMode": "dost",
+    "personaProfileVersion": 7,
+    "customSystemPrompt": "",
+    "preferredLanguage": "roman-urdu",
+    "clockTimezone": "Asia/Karachi",
+    "debugIntentLogging": false,
+    "sttEngine": "gemini-whisper",
+    "wakeWordEnabled": true,
+    "wakeWordSensitivity": 0.75,
+    "voiceIdleTimeoutSeconds": 18,
+    "proactiveIntervalSeconds": 30,
+    "proactiveMode": "QUIET",
+    "notifications": {
+      "criticalFaults": true,
+      "missionUpdates": true,
+      "securityBreaches": true,
+      "marketingComms": false
+    }
+  },
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Optimize DB Queries",
+      "priority": "P1",
+      "progress": 78,
+      "status": "IN_PROGRESS",
+      "category": "Database Indexing",
+      "eta": "14m"
+    },
+    {
+      "id": "task-2",
+      "title": "Sync Memory Nodes",
+      "priority": "P2",
+      "progress": 92,
+      "status": "IN_PROGRESS",
+      "category": "Permanent Storage",
+      "eta": "4m"
+    },
+    {
+      "id": "task-3",
+      "title": "Model Calibration v3.7",
+      "priority": "P3",
+      "progress": 45,
+      "status": "IN_PROGRESS",
+      "category": "Neural Core",
+      "eta": "42m"
+    },
+    {
+      "id": "task-4",
+      "title": "Cold Vault Snapshot",
+      "priority": "P4",
+      "progress": 100,
+      "status": "COMPLETED",
+      "category": "Backup Ops",
+      "eta": "Done"
+    }
+  ],
+  "devices": [
+    {
+      "id": "dev-1",
+      "name": "OP-ALPHA-MOBILE",
+      "os": "iOS 17.2",
+      "ip": "192.168.1.104",
+      "location": "HQ-SECTOR-7",
+      "battery": 84,
+      "isPrimary": true,
+      "pushEnabled": true,
+      "status": "ONLINE",
+      "uptime": "4d 12h",
+      "role": "PRIMARY COMMAND",
+      "lastSync": "12s ago"
+    },
+    {
+      "id": "dev-2",
+      "name": "CMD-WORKSTATION-01",
+      "os": "Windows 11 Enterprise",
+      "ip": "10.0.0.42",
+      "location": "SECURE-FACILITY-A",
+      "status": "ONLINE",
+      "uptime": "14d 6h",
+      "role": "ADMIN_NODE",
+      "lastSync": "Just now"
+    },
+    {
+      "id": "dev-3",
+      "name": "BASE-HUB-CENTRAL",
+      "os": "IoT-OS v3.1",
+      "ip": "192.168.1.2",
+      "location": "PRIMARY RESIDENCE",
+      "status": "ONLINE",
+      "uptime": "45d 1h",
+      "role": "LOCAL_EXEC",
+      "automationsCount": 8,
+      "lastSync": "1m ago"
+    },
+    {
+      "id": "dev-4",
+      "name": "FIELD-PAD-BETA",
+      "os": "iPadOS 16.6",
+      "ip": "192.168.1.115",
+      "location": "REMOTE_ZONE_3",
+      "battery": 19,
+      "status": "OFFLINE",
+      "uptime": "Offline",
+      "role": "FIELD SCOUT",
+      "lastSync": "3d ago"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-1",
+      "name": "SEC_BREACH_LOCKDOWN",
+      "enabled": true,
+      "triggerType": "SENSOR",
+      "triggerCondition": "IF sensor(motion_main_hall) == trigger AND time > 22:00",
+      "actionExecution": "THEN exec(doors_lock_all), notify(admin, 'CRITICAL')",
+      "lastExecuted": "Just now",
+      "executionCount": 4,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rule-2",
+      "name": "SYS_BACKUP_ROUTINE",
+      "enabled": true,
+      "triggerType": "SCHEDULE_CRON",
+      "triggerCondition": "ON schedule(cron: '0 3 * * *')",
+      "actionExecution": "THEN run_script(db_dump_v2.sh), upload(s3_cold_vault)",
+      "lastExecuted": "7h ago",
+      "executionCount": 142,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rule-3",
+      "name": "TEMP_REGULATION_A",
+      "enabled": true,
+      "triggerType": "THRESHOLD",
+      "triggerCondition": "IF sensor(temp_rack_1) > 28.5C",
+      "actionExecution": "THEN hvac(zone_1).set(18C), fans.speed(100%)",
+      "lastExecuted": "34m ago",
+      "executionCount": 89,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rule-4",
+      "name": "FLEET_BATTERY_ALERT",
+      "enabled": true,
+      "triggerType": "EVENT",
+      "triggerCondition": "IF any(device.battery < 20%)",
+      "actionExecution": "THEN push_notification('Low Power Warning'), log_telemetry()",
+      "lastExecuted": "1h ago",
+      "executionCount": 12,
+      "status": "ACTIVE"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log-1788610867348",
+      "timestamp": "05:21:07 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2266,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610836809",
+      "timestamp": "05:20:36 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2266,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610773685",
+      "timestamp": "05:19:33 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1849,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610622990",
+      "timestamp": "05:17:02 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1730,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610491334",
+      "timestamp": "05:14:51 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2346,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610464211",
+      "timestamp": "05:14:24 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2168,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610442778",
+      "timestamp": "05:14:02 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2494,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610422391",
+      "timestamp": "05:13:42 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2134,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610402668",
+      "timestamp": "05:13:22 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1933,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610387253",
+      "timestamp": "05:13:07 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2128,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610369271",
+      "timestamp": "05:12:49 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2099,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788610102002",
+      "timestamp": "05:08:22 PM",
+      "action": "rule_manual_trigger",
+      "status": "SUCCESS",
+      "category": "CORE_SYS",
+      "latencyMs": 64,
+      "details": {
+        "ruleId": "rule-1"
+      }
+    },
+    {
+      "id": "log-1788610035252",
+      "timestamp": "05:07:15 PM",
+      "action": "engine_config_calibrated",
+      "status": "SUCCESS",
+      "category": "CORE_SYS",
+      "latencyMs": 10,
+      "details": {
+        "wakeWordEnabled": true
+      }
+    },
+    {
+      "id": "log-1788610034440",
+      "timestamp": "05:07:14 PM",
+      "action": "engine_config_calibrated",
+      "status": "SUCCESS",
+      "category": "CORE_SYS",
+      "latencyMs": 10,
+      "details": {
+        "wakeWordEnabled": false
+      }
+    },
+    {
+      "id": "log-1788609922185",
+      "timestamp": "05:05:22 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1693,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788605903056",
+      "timestamp": "03:58:23 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 3465,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788605862962",
+      "timestamp": "03:57:42 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 3287,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788605187839",
+      "timestamp": "03:46:27 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2346,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788603400011",
+      "timestamp": "03:16:40 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 3864,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788603386047",
+      "timestamp": "03:16:26 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 3402,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788603373546",
+      "timestamp": "03:16:13 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1487,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788603212516",
+      "timestamp": "03:13:32 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2422,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788603124377",
+      "timestamp": "03:12:04 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1952,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788601474139",
+      "timestamp": "02:44:34 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 2777,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788600788774",
+      "timestamp": "02:33:08 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1956,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788600423976",
+      "timestamp": "02:27:03 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 8304,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788528615188",
+      "timestamp": "06:30:15 PM",
+      "action": "engine_config_calibrated",
+      "status": "SUCCESS",
+      "category": "CORE_SYS",
+      "latencyMs": 10,
+      "details": {
+        "ttsPrimaryProvider": "gemini",
+        "ttsEnglishProvider": "gemini",
+        "ttsHindiProvider": "gemini",
+        "ttsUrduProvider": "gemini",
+        "ttsRomanUrduProvider": "gemini",
+        "ttsEnglishModel": "gemini-3.1-flash-tts-preview",
+        "ttsHindiModel": "gemini-3.1-flash-tts-preview",
+        "ttsUrduModel": "gemini-3.1-flash-tts-preview",
+        "ttsRomanUrduModel": "gemini-3.1-flash-tts-preview",
+        "ttsEnglishVoiceId": "Charon",
+        "ttsHindiVoiceId": "Charon",
+        "ttsUrduVoiceId": "Charon",
+        "ttsRomanUrduVoiceId": "Charon"
+      }
+    },
+    {
+      "id": "log-1788528611820",
+      "timestamp": "06:30:11 PM",
+      "action": "engine_config_calibrated",
+      "status": "SUCCESS",
+      "category": "CORE_SYS",
+      "latencyMs": 10,
+      "details": {
+        "ttsPrimaryProvider": "gemini",
+        "ttsEnglishProvider": "gemini",
+        "ttsHindiProvider": "gemini",
+        "ttsUrduProvider": "gemini",
+        "ttsRomanUrduProvider": "gemini",
+        "ttsEnglishModel": "gemini-3.1-flash-tts-preview",
+        "ttsHindiModel": "gemini-3.1-flash-tts-preview",
+        "ttsUrduModel": "gemini-3.1-flash-tts-preview",
+        "ttsRomanUrduModel": "gemini-3.1-flash-tts-preview",
+        "ttsEnglishVoiceId": "Sulafat",
+        "ttsHindiVoiceId": "Sulafat",
+        "ttsUrduVoiceId": "Sulafat",
+        "ttsRomanUrduVoiceId": "Sulafat"
+      }
+    },
+    {
+      "id": "log-1788528607132",
+      "timestamp": "06:30:07 PM",
+      "action": "engine_config_calibrated",
+      "status": "SUCCESS",
+      "category": "CORE_SYS",
+      "latencyMs": 10,
+      "details": {
+        "ttsPrimaryProvider": "gemini",
+        "ttsEnglishProvider": "gemini",
+        "ttsHindiProvider": "gemini",
+        "ttsUrduProvider": "gemini",
+        "ttsRomanUrduProvider": "gemini",
+        "ttsEnglishModel": "gemini-3.1-flash-tts-preview",
+        "ttsHindiModel": "gemini-3.1-flash-tts-preview",
+        "ttsUrduModel": "gemini-3.1-flash-tts-preview",
+        "ttsRomanUrduModel": "gemini-3.1-flash-tts-preview",
+        "ttsEnglishVoiceId": "Achird",
+        "ttsHindiVoiceId": "Achird",
+        "ttsUrduVoiceId": "Achird",
+        "ttsRomanUrduVoiceId": "Achird"
+      }
+    },
+    {
+      "id": "log-1788528478223",
+      "timestamp": "06:27:58 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 3011,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788528449184",
+      "timestamp": "06:27:29 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 2559,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788527801889",
+      "timestamp": "06:16:41 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1901,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788527790892",
+      "timestamp": "06:16:30 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1537,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788527646844",
+      "timestamp": "06:14:06 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1938,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788527622687",
+      "timestamp": "06:13:42 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2484,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788525701588",
+      "timestamp": "05:41:41 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 2706,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788525328452",
+      "timestamp": "05:35:28 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2342,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788525314931",
+      "timestamp": "05:35:14 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 16560,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788525270321",
+      "timestamp": "05:34:30 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 2620,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788524484175",
+      "timestamp": "05:21:24 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2326,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788524087871",
+      "timestamp": "05:14:47 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2080,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788434359316",
+      "timestamp": "04:19:19 PM",
+      "action": "voice_turn_audio_started",
+      "status": "WARN",
+      "category": "TOOL_CALL",
+      "latencyMs": 2898,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419902086",
+      "timestamp": "12:18:22 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 2106,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419874062",
+      "timestamp": "12:17:54 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1753,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419861224",
+      "timestamp": "12:17:41 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1222,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419841537",
+      "timestamp": "12:17:21 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1263,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419807032",
+      "timestamp": "12:16:47 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1884,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419763948",
+      "timestamp": "12:16:03 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1288,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419735913",
+      "timestamp": "12:15:35 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1917,
+      "details": {
+        "engine": "gemini"
+      }
+    },
+    {
+      "id": "log-1788419670864",
+      "timestamp": "12:14:30 PM",
+      "action": "voice_turn_audio_started",
+      "status": "SUCCESS",
+      "category": "TOOL_CALL",
+      "latencyMs": 1329,
+      "details": {
+        "engine": "gemini"
+      }
+    }
+  ],
+  "updatedAt": "2026-09-05T12:21:07.739Z"
+}

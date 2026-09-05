@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bg-primary: #070707;
+    --color-bg-panel: #0D0C0A;
+    --color-bg-panel-light: #161411;
+    --color-amber-primary: #FFC24B;
+    --color-amber-secondary: #E5A82E;
+    --color-amber-muted: #805E1F;
+    --color-amber-glow: rgba(255, 194, 75, 0.15);
+    --color-border: rgba(255, 194, 75, 0.18);
+    --color-border-bright: rgba(255, 194, 75, 0.45);
+  }
+
+  body {
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #070707;
+    color: #E8E6E3;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .font-display {
+    font-family: 'Rajdhani', 'Space Grotesk', sans-serif;
+  }
+}
+
+:where(button, a, input, select, textarea):focus-visible { outline: 2px solid #FFC24B; outline-offset: 3px; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.contact-input { display: block; width: 100%; min-width: 0; margin-top: .35rem; padding: .6rem .75rem; background: #090807; border: 1px solid #ffc24b40; border-radius: .35rem; color: #eee; }
+main, .hud-panel, .hud-panel > * { min-width: 0; }
+
+/* Custom Tactical Glassmorphism & Sci-Fi HUD Elements */
+.hud-panel {
+  background: linear-gradient(135deg, rgba(16, 14, 11, 0.85) 0%, rgba(10, 9, 8, 0.95) 100%);
+  border: 1px solid rgba(255, 194, 75, 0.16);
+  backdrop-filter: blur(12px);
+  position: relative;
+}
+
+.hud-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-top: 1px solid #FFC24B;
+  border-left: 1px solid #FFC24B;
+}
+
+.hud-panel::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 6px;
+  height: 6px;
+  border-bottom: 1px solid #FFC24B;
+  border-right: 1px solid #FFC24B;
+}
+
+.hud-panel-active {
+  border-color: rgba(255, 194, 75, 0.45);
+  box-shadow: 0 0 20px rgba(255, 194, 75, 0.08), inset 0 0 15px rgba(255, 194, 75, 0.03);
+}
+
+/* Global WhatsApp alerts need their own positioning authority. `.hud-panel`
+ * intentionally uses position:relative for corner ornaments, which previously
+ * overrode Tailwind's `fixed` utility and pushed the toast off the left edge. */
+.max-message-alert {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 70;
+  width: min(23rem, calc(100vw - 2rem));
+  min-width: 0;
+  padding: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(52, 211, 153, 0.28);
+  border-radius: 0.75rem;
+  background: linear-gradient(145deg, rgba(15, 14, 11, 0.98), rgba(7, 7, 7, 0.98));
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.55), 0 0 24px rgba(52, 211, 153, 0.08);
+  backdrop-filter: blur(16px);
+  animation: max-alert-enter 180ms ease-out both;
+}
+
+.max-message-alert::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: linear-gradient(#34d399, #ffc24b);
+}
+
+@keyframes max-alert-enter {
+  from { opacity: 0; transform: translate3d(18px, 8px, 0) scale(0.98); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@media (max-width: 640px) {
+  .max-message-alert {
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    width: calc(100vw - 1.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .max-message-alert { animation: none; }
+}
+
+.max-markdown > :first-child { margin-top: 0; }
+.max-markdown > :last-child { margin-bottom: 0; }
+.max-markdown p { margin: 0.25rem 0; }
+.max-markdown ul, .max-markdown ol { margin: 0.35rem 0; padding-left: 1.25rem; }
+.max-markdown ul { list-style: disc; }
+.max-markdown ol { list-style: decimal; }
+.max-markdown h1, .max-markdown h2, .max-markdown h3 { margin: 0.45rem 0 0.2rem; color: #FFC24B; font-weight: 700; }
+.max-markdown strong { color: #FFC24B; font-weight: 700; }
+.max-markdown code { font-family: "JetBrains Mono", monospace; color: #FCD34D; }
+
+.hud-btn {
+  background: rgba(255, 194, 75, 0.06);
+  border: 1px solid rgba(255, 194, 75, 0.25);
+  color: #FFC24B;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hud-btn:hover {
+  background: rgba(255, 194, 75, 0.15);
+  border-color: #FFC24B;
+  box-shadow: 0 0 12px rgba(255, 194, 75, 0.25);
+}
+
+.hud-btn-primary {
+  background: #FFC24B;
+  color: #0B0A08;
+  font-weight: 600;
+  border: 1px solid #FFC24B;
+  box-shadow: 0 0 15px rgba(255, 194, 75, 0.35);
+  transition: all 0.2s ease;
+}
+
+.hud-btn-primary:hover {
+  background: #FFD475;
+  box-shadow: 0 0 22px rgba(255, 194, 75, 0.6);
+  transform: translateY(-1px);
+}
+
+/* Scanline and Grid overlays */
+.cyber-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 194, 75, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 194, 75, 0.03) 1px, transparent 1px);
+}
+
+.scanlines {
+  position: relative;
+}
+
+.scanlines::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+  z-index: 10;
+  background-size: 100% 3px, 6px 100%;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* Custom tactical scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0A08;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 194, 75, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 194, 75, 0.4);
+}
+
+/* Keyframe animations */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+@keyframes radar-sweep {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+.animate-radar {
+  animation: radar-sweep 8s linear infinite;
+}

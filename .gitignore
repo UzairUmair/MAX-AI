@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.runtime/
+.DS_Store
+*.log
+.env*
+!.env.example
+secrets.local.json
+data/state.json
+data/state.*.tmp
+data/whatsapp-messages.json
+data/master-secret
+# Local Baileys sessions must never enter source control. Production sessions
+# live under %APPDATA%/MAX-AI/whatsapp; this also protects a dev fallback.
+.max-ai/whatsapp/
+data/whatsapp-auth/

@@ -1,0 +1,10 @@
+{
+  "name": "MAX Personal AI System",
+  "description": "Futuristic command center and proactive permanent memory AI companion with multi-device fleet control and intelligent automation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
