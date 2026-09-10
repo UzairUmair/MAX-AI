@@ -1,0 +1,6 @@
+Vosk small US English model 0.15
+Source: https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+Published license: Apache License 2.0 (https://alphacephei.com/vosk/models)
+Copyright 2020 Alpha Cephei Inc.
+Archive SHA-256: 30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498
+Model weights are unmodified. MAX adds a StorageService version marker.

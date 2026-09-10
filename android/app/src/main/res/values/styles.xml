@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.MAX" parent="android:style/Theme.Material.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">false</item><item name="android:colorAccent">#FFC343</item><item name="android:windowBackground">#080908</item></style>
+    <style name="Theme.MAX.Splash" parent="Theme.SplashScreen"><item name="windowSplashScreenBackground">#080908</item><item name="windowSplashScreenAnimatedIcon">@drawable/ic_max</item><item name="postSplashScreenTheme">@style/Theme.MAX</item></style>
+    <color name="icon_background">#080908</color>
+</resources>

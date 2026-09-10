@@ -1,0 +1,5 @@
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="ai.max.assistant.assistant.MaxSessionService"
+    android:recognitionService="ai.max.assistant.assistant.MaxRecognitionService"
+    android:settingsActivity="ai.max.assistant.MainActivity"
+    android:supportsAssist="true" android:supportsLaunchVoiceAssistFromKeyguard="false" />
